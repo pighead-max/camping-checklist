@@ -1,0 +1,87 @@
+<!doctype html><html lang="zh-Hant"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#172b29"><title>東坪崙山｜車隊裝備 Checklist V2.5</title>
+<style>
+:root{font-family:-apple-system,BlinkMacSystemFont,"Noto Sans TC",sans-serif;color:#eaf4ed;background:#101c1b}*{box-sizing:border-box}body{margin:0}header{padding:32px 18px;background:linear-gradient(135deg,#142722bb,#142722ed),linear-gradient(25deg,#4b5d3c,#a8875d);border-bottom:1px solid #526454}main{max-width:900px;margin:auto;padding:20px 14px 70px}h1{font-size:clamp(27px,5vw,42px);margin:8px 0}h2{font-size:21px;margin:0 0 12px}.muted{color:#b8c7be}.eyebrow{letter-spacing:2px;color:#d7b87e;font-size:12px;font-weight:700}.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:9px;margin:18px 0}.stat,.panel{background:#1c302d;border:1px solid #39514a;border-radius:16px;padding:16px}.stat strong{display:block;font-size:25px}.stat small{color:#b9c7bd}.controls{display:flex;gap:9px;flex-wrap:wrap;margin:18px 0}button,select{font:inherit;border:1px solid #60786a;border-radius:12px;padding:12px 14px;color:#f1f5ed;background:#29433a;cursor:pointer}button.active,button.primary{background:#c5a36b;color:#1a251d;border-color:#c5a36b;font-weight:750}button:focus-visible,select:focus-visible{outline:3px solid #e9c98c}.bar{height:12px;background:#354941;border-radius:50px;overflow:hidden;margin:10px 0}.fill{height:100%;background:#c4ad78;width:0;transition:width .2s}.vehicle{display:flex;justify-content:space-between;gap:10px;align-items:center}.item{display:grid;grid-template-columns:1fr auto;gap:12px;padding:14px 0;border-top:1px solid #344940}.item b{font-size:16px}.item small{display:block;color:#afc0b5;margin-top:4px}.item select{max-width:130px;min-width:112px;padding:9px}.hint{font-size:13px;color:#c0cfc5;line-height:1.6}.notice{padding:12px 14px;border-left:3px solid #c5a36b;background:#263c33;border-radius:5px}.hidden{display:none}@media(max-width:460px){.stats{grid-template-columns:repeat(3,1fr)}.stat{padding:10px}.stat strong{font-size:20px}.item{gap:6px}.item select{min-width:106px}}
+</style></head><body><header><div style="max-width:900px;margin:auto"><div class="eyebrow">VOLVO OFF-ROAD CAMPING · V2.5</div><h1>東坪崙山野營</h1><div>2026／12／18－12／19　·　3 輛車　·　5 人</div><p class="muted">個人裝備整備清單｜選擇車次、逐項確認、只分享該車進度</p></div></header><main>
+<div class="stats"><div class="stat"><strong>55</strong><small>全車隊項目</small></div><div class="stat"><strong>30 L</strong><small>飲用水</small></div><div class="stat"><strong>4 支</strong><small>對講機</small></div></div>
+<section class="panel"><h2>選擇你的車次</h2><div class="controls" id="tabs"><button type="button" class="active" onclick="setCar(0)">1 號車 · Rong</button><button type="button"  onclick="setCar(1)">2 號車 · Eric</button><button type="button"  onclick="setCar(2)">3 號車 · Scott</button></div><div id="summary" aria-live="polite"><div class="muted">黑色 Volvo XC60｜駕駛 Rong｜乘客 Edison</div><div class="vehicle"><strong>完成 0／16 項</strong><strong>0%</strong></div><div class="bar"><div class="fill" style="width:0%"></div></div></div></section>
+<section class="panel" style="margin-top:14px"><div class="vehicle"><h2>裝備 Checklist</h2><span id="count" class="muted">16 項</span></div><div class="controls"><button id="all" class="active" onclick="setFilter('all')">全部</button><button id="todo" onclick="setFilter('todo')">未完成</button><button id="done" onclick="setFilter('done')">已完成</button></div><div id="items"><div class="item"><div><b>礦泉水（5 公升） × 2 桶</b><small>歸屬：共用｜共10公升</small></div><select aria-label="礦泉水（5 公升） 準備狀態"><option>未準備</option><option>已準備</option><option>已上車</option></select></div><div class="item"><div><b>個人帳 × 1 頂</b><small>歸屬：Edison</small></div><select aria-label="個人帳 準備狀態"><option>未準備</option><option>已準備</option><option>已上車</option></select></div><div class="item"><div><b>手沖咖啡器具 × 1 組</b><small>歸屬：共用｜細項待確認</small></div><select aria-label="手沖咖啡器具 準備狀態"><option>未準備</option><option>已準備</option><option>已上車</option></select></div><div class="item"><div><b>精品咖啡豆 × 1 份</b><small>歸屬：共用｜重量待確認</small></div><select aria-label="精品咖啡豆 準備狀態"><option>未準備</option><option>已準備</option><option>已上車</option></select></div><div class="item"><div><b>睡墊 × 1 張</b><small>歸屬：Edison</small></div><select aria-label="睡墊 準備狀態"><option>未準備</option><option>已準備</option><option>已上車</option></select></div><div class="item"><div><b>睡袋 × 1 個</b><small>歸屬：Edison</small></div><select aria-label="睡袋 準備狀態"><option>未準備</option><option>已準備</option><option>已上車</option></select></div><div class="item"><div><b>露營燈 × 2 盞</b><small>歸屬：Edison</small></div><select aria-label="露營燈 準備狀態"><option>未準備</option><option>已準備</option><option>已上車</option></select></div><div class="item"><div><b>瓦斯爐 × 1 台</b><small>歸屬：共用</small></div><select aria-label="瓦斯爐 準備狀態"><option>未準備</option><option>已準備</option><option>已上車</option></select></div><div class="item"><div><b>火鍋鍋子 × 1 個</b><small>歸屬：共用</small></div><select aria-label="火鍋鍋子 準備狀態"><option>未準備</option><option>已準備</option><option>已上車</option></select></div><div class="item"><div><b>烤盤 × 1 個</b><small>歸屬：共用</small></div><select aria-label="烤盤 準備狀態"><option>未準備</option><option>已準備</option><option>已上車</option></select></div><div class="item"><div><b>罐裝瓦斯 × 2 罐</b><small>歸屬：共用</small></div><select aria-label="罐裝瓦斯 準備狀態"><option>未準備</option><option>已準備</option><option>已上車</option></select></div><div class="item"><div><b>睡袋 × 1 個</b><small>歸屬：Rong</small></div><select aria-label="睡袋 準備狀態"><option>未準備</option><option>已準備</option><option>已上車</option></select></div><div class="item"><div><b>枕頭 × 1 個</b><small>歸屬：Rong</small></div><select aria-label="枕頭 準備狀態"><option>未準備</option><option>已準備</option><option>已上車</option></select></div><div class="item"><div><b>對講機 × 2 支</b><small>歸屬：Edison｜車隊共用</small></div><select aria-label="對講機 準備狀態"><option>未準備</option><option>已準備</option><option>已上車</option></select></div><div class="item"><div><b>輕便雨衣 × 1 件</b><small>歸屬：Rong</small></div><select aria-label="輕便雨衣 準備狀態"><option>未準備</option><option>已準備</option><option>已上車</option></select></div><div class="item"><div><b>輕便雨衣 × 1 件</b><small>歸屬：Edison</small></div><select aria-label="輕便雨衣 準備狀態"><option>未準備</option><option>已準備</option><option>已上車</option></select></div></div></section>
+<section class="panel" style="margin-top:14px"><h2>分享該車準備進度</h2><p class="hint">自動產生目前車輛的 PNG 圖片，包含完成率及所有裝備狀態，不包含其他兩輛車。可透過手機分享至 LINE。</p><div class="controls"><button class="primary" onclick="share()">分享這台車圖片</button><button onclick="downloadImage()">下載進度圖片 PNG</button><button onclick="copyText()">複製進度文字</button><button onclick="downloadBackup()">匯出文字備份</button></div><p id="feedback" class="hint" role="status"></p></section>
+<p class="notice hint"><strong>使用提醒：</strong>如果能看到清單卻無法切換車輛或勾選，表示目前開啟工具未執行 JavaScript。iPhone「檔案」預覽不一定支援互動；建議將網頁部署至 HTTPS 網址後用 Safari 開啟。<br/>此版本為各裝置獨立使用，不會跨手機同步。勾選資料儲存在目前瀏覽器的本機儲存空間；若以 LINE 預覽、檔案 App 或私人瀏覽開啟，可能無法持久保存。建議固定使用同一瀏覽器，並定期匯出紀錄備份。</p></main>
+<script>
+const cars=[{"name": "Rong", "model": "XC60", "color": "黑色", "passenger": "Edison", "items": [["共用", "礦泉水（5 公升）", 2, "桶", "共10公升"], ["Edison", "個人帳", 1, "頂", ""], ["共用", "手沖咖啡器具", 1, "組", "細項待確認"], ["共用", "精品咖啡豆", 1, "份", "重量待確認"], ["Edison", "睡墊", 1, "張", ""], ["Edison", "睡袋", 1, "個", ""], ["Edison", "露營燈", 2, "盞", ""], ["共用", "瓦斯爐", 1, "台", ""], ["共用", "火鍋鍋子", 1, "個", ""], ["共用", "烤盤", 1, "個", ""], ["共用", "罐裝瓦斯", 2, "罐", ""], ["Rong", "睡袋", 1, "個", ""], ["Rong", "枕頭", 1, "個", ""], ["Edison", "對講機", 2, "支", "車隊共用"], ["Rong", "輕便雨衣", 1, "件", ""], ["Edison", "輕便雨衣", 1, "件", ""]]}, {"name": "Eric", "model": "V90 Cross Country", "color": "白色", "passenger": "Hanks", "items": [["共用", "客廳帳", 1, "頂", ""], ["共用", "折疊桌", 1, "張", ""], ["Eric", "行軍床", 1, "張", "Eric 使用"], ["共用", "大椅子", 4, "張", ""], ["共用", "小椅子", 2, "張", ""], ["共用", "露營燈", 4, "盞", ""], ["共用", "飲用水桶（10 公升）", 1, "個", "裝滿10公升飲用水"], ["共用", "掛燈營繩", 1, "條", ""], ["共用", "焚火台", 1, "座", ""], ["共用", "睡袋", 1, "個", ""], ["共用", "充氣床墊", 3, "張", ""], ["共用", "三人帳", 1, "頂", ""], ["共用", "冰袋", 1, "個", "非小冰箱"], ["共用", "急救包", 1, "組", ""], ["共用", "龍眼木", 10, "公斤", ""], ["共用", "脫困板", 2, "組", ""], ["共用", "拖車繩", 1, "條", "規格 10T"], ["共用", "瓦斯爐", 1, "台", ""], ["共用", "茶壺", 1, "個", ""], ["共用", "CO 偵測器（一氧化碳）", 1, "台", ""], ["共用", "營繩燈", 1, "組", "與掛燈營繩分列"], ["共用", "充氣幫浦", 1, "台", ""], ["共用", "天幕", 1, "頂", ""], ["Hanks", "行軍床", 1, "張", "Hanks 使用"], ["Eric", "電熱毯", 1, "件", ""], ["Eric", "行動電源", 1, "台", "1 kWh（1000 Wh）"], ["Eric", "輕便雨衣", 1, "件", ""], ["Hanks", "輕便雨衣", 1, "件", ""], ["Eric", "對講機", 2, "支", "車隊共用"]]}, {"name": "Scott", "model": "XC60", "color": "白色", "passenger": "無", "items": [["Scott", "個人帳", 1, "頂", ""], ["Scott", "睡袋", 1, "個", ""], ["Scott", "睡墊", 1, "張", ""], ["共用", "飲用水（5 公升）", 2, "桶", "共10公升"], ["共用", "濃縮咖啡器具", 1, "組", "細項待確認"], ["共用", "精品咖啡豆", 1, "份", "重量待確認"], ["共用", "露營燈", 1, "盞", ""], ["共用", "保冰袋", 1, "個", ""], ["Scott", "木炭", 2, "包", ""], ["Scott", "輕便雨衣", 1, "件", ""]]}];
+const KEY='dongpinglun-v23-checklist';
+let selected=0,filter='all',state={};
+try{state=JSON.parse(localStorage.getItem(KEY)||'{}')||{}}catch(e){state={}}
+function save(){try{localStorage.setItem(KEY,JSON.stringify(state))}catch(e){document.getElementById('feedback').textContent='目前環境無法儲存，請先分享或匯出紀錄。'}}
+function key(i,j){return i+'-'+j}
+function status(i,j){return state[key(i,j)]||'未準備'}
+function complete(s){return s==='已準備'||s==='已上車'}
+function stats(i){const total=cars[i].items.length;const done=cars[i].items.filter((_,j)=>complete(status(i,j))).length;return {total,done,pct:Math.round(done/total*100)}}
+function setCar(i){selected=i;filter='all';render()}
+function setFilter(f){filter=f;render()}
+function update(j,v){state[key(selected,j)]=v;save();render()}
+function el(tag,cls,txt){const x=document.createElement(tag);if(cls)x.className=cls;if(txt!==undefined)x.textContent=txt;return x}
+function render(){
+const tabs=document.getElementById('tabs');tabs.replaceChildren();
+cars.forEach((c,i)=>{const b=el('button',i===selected?'active':'',`${i+1} 號車 · ${c.name}`);b.onclick=()=>setCar(i);tabs.append(b)});
+const c=cars[selected],s=stats(selected),sum=document.getElementById('summary');sum.replaceChildren();
+sum.append(el('div','muted',`${c.color} Volvo ${c.model}｜駕駛 ${c.name}｜乘客 ${c.passenger}`));
+const line=el('div','vehicle');line.append(el('strong','',`完成 ${s.done}／${s.total} 項`),el('strong','',`${s.pct}%`));sum.append(line);
+const bar=el('div','bar');const fill=el('div','fill');fill.style.width=s.pct+'%';bar.append(fill);sum.append(bar);
+document.getElementById('count').textContent=`${s.total} 項`;
+['all','todo','done'].forEach(f=>document.getElementById(f).className=filter===f?'active':'');
+const list=document.getElementById('items');list.replaceChildren();
+c.items.forEach((it,j)=>{const v=status(selected,j);if(filter==='todo'&&complete(v)||filter==='done'&&!complete(v))return;
+const row=el('div','item');const info=el('div');info.append(el('b','',it[1]+' × '+it[2]+' '+it[3]));info.append(el('small','',`歸屬：${it[0]}${it[4]?'｜'+it[4]:''}`));
+const sel=el('select');sel.setAttribute('aria-label',it[1]+' 準備狀態');['未準備','已準備','已上車'].forEach(opt=>{const o=el('option','',opt);o.value=opt;sel.append(o)});sel.value=v;sel.onchange=()=>update(j,sel.value);row.append(info,sel);list.append(row)});
+if(!list.childNodes.length)list.append(el('p','muted','目前沒有符合篩選條件的裝備。'));
+}
+function report(){const c=cars[selected],s=stats(selected);return `【東坪崙山野營｜${selected+1} 號車 ${c.name}】\n2026/12/18–12/19\n車型：${c.color} Volvo ${c.model}\n駕駛：${c.name}｜乘客：${c.passenger}\n準備完成率：${s.pct}%（${s.done}/${s.total} 項）\n\n`+c.items.map((it,j)=>{const v=status(selected,j);return `${v==='已上車'?'☑ 已上車':v==='已準備'?'✓ 已準備':'☐ 未準備'}｜${it[1]} × ${it[2]} ${it[3]}（${it[0]}）`}).join('\n')+'\n\n※此為該車個別回報，非即時同步資料。'}
+async function copyText(){const t=report();try{await navigator.clipboard.writeText(t);document.getElementById('feedback').textContent='已複製這台車的進度，可貼到 LINE。'}catch(e){fallback(t)}}
+function fallback(t){const a=document.createElement('textarea');a.value=t;a.style.width='100%';a.rows=10;document.getElementById('feedback').replaceChildren(a);a.select();document.getElementById('feedback').append(el('span','','請長按選取上方文字並複製。'))}
+
+function imageCanvas(){
+ const c=cars[selected],st=stats(selected),w=1080,pad=64,rowH=61,top=340,h=top+c.items.length*rowH+125;
+ const canvas=document.createElement('canvas');canvas.width=w;canvas.height=h;
+ const x=canvas.getContext('2d');x.fillStyle='#12241f';x.fillRect(0,0,w,h);
+ x.fillStyle='#2c483b';x.fillRect(0,0,w,220);
+ x.fillStyle='#e1b979';x.font='bold 28px sans-serif';x.fillText('VOLVO OFF-ROAD CAMPING  ·  V2.3',pad,62);
+ x.fillStyle='#ffffff';x.font='bold 48px sans-serif';x.fillText(`${selected+1} 號車｜${c.name} 裝備進度`,pad,129);
+ x.font='26px sans-serif';x.fillStyle='#d4e3d9';x.fillText(`${c.color} Volvo ${c.model}  ·  2026/12/18–12/19`,pad,181);
+ x.fillStyle='#f6ead2';x.font='bold 44px sans-serif';x.fillText(`完成率 ${st.pct}%`,pad,277);
+ x.fillStyle='#5b7664';x.fillRect(420,248,580,30);
+ x.fillStyle='#e1b979';x.fillRect(420,248,580*st.pct/100,30);
+ x.fillStyle='#c9d7cc';x.font='25px sans-serif';x.fillText(`${st.done} / ${st.total} 項完成`,pad,320);
+ c.items.forEach((it,j)=>{
+  const y=top+j*rowH,stt=status(selected,j);
+  if(j%2===0){x.fillStyle='#20382f';x.fillRect(42,y-37,996,rowH)}
+  x.fillStyle=stt==='已上車'?'#bfe6ba':stt==='已準備'?'#e5cf91':'#b7c8bb';
+  x.font='bold 25px sans-serif';x.fillText(stt==='已上車'?'● 已上車':stt==='已準備'?'✓ 已準備':'○ 未準備',pad,y);
+  x.fillStyle='#f0f5ee';x.font='25px sans-serif';
+  let name=`${it[1]} × ${it[2]} ${it[3]}`;x.fillText(name,260,y);
+  x.fillStyle='#b8c7ba';x.font='21px sans-serif';x.fillText(it[0],910,y);
+ });
+ x.fillStyle='#c0cdbf';x.font='23px sans-serif';x.fillText('各車獨立清點 · 圖片僅顯示本車狀態 · 非即時同步',pad,h-48);
+ return canvas;
+}
+function canvasBlob(){return new Promise(resolve=>imageCanvas().toBlob(resolve,'image/png'))}
+async function downloadImage(){
+ const blob=await canvasBlob();if(!blob){document.getElementById('feedback').textContent='圖片產生失敗，請改用複製文字。';return}
+ const url=URL.createObjectURL(blob),a=document.createElement('a');a.href=url;a.download=`${cars[selected].name}_裝備進度.png`;a.click();setTimeout(()=>URL.revokeObjectURL(url),3000);
+ document.getElementById('feedback').textContent='已產生目前車輛的 PNG 進度圖片。';
+}
+async function share(){
+ const blob=await canvasBlob();if(!blob){await copyText();return}
+ const file=new File([blob],`${cars[selected].name}_裝備進度.png`,{type:'image/png'});
+ if(navigator.canShare&&navigator.canShare({files:[file]})){
+  try{await navigator.share({files:[file],title:`${cars[selected].name} 車裝備進度`});return}
+  catch(e){if(e.name==='AbortError')return}
+ }
+ await downloadImage();
+ document.getElementById('feedback').textContent='此瀏覽器不支援直接分享圖片，已嘗試下載 PNG，請從照片或檔案分享到 LINE。';
+}
+function downloadBackup(){const text=report();const blob=new Blob([text],{type:'text/plain;charset=utf-8'}),url=URL.createObjectURL(blob),a=document.createElement('a');a.href=url;a.download=`${cars[selected].name}_裝備進度.txt`;a.click();setTimeout(()=>URL.revokeObjectURL(url),1000)}
+try { render(); } catch (err) {
+  document.getElementById('feedback').textContent='互動程式未能啟動，已保留可閱讀的裝備清單。請改用 Safari 開啟，或回報錯誤：'+err.message;
+}
+</script></body></html>
